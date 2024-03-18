@@ -2,15 +2,15 @@ Welcome to the the-web-is-for-everyone-interactive-functionality wiki!
 
 ## DLC
 
-- [💡 Analyseren]()
-- [✏️ Ontwerpen]()
-- [🔨 Bouwen]()
-- [🖥️ Integreren]()
-- [🎮 Testen]()
+- [💡 Analyseren](https://github.com/Annevd/the-web-is-for-everyone-interactive-functionality/wiki/1.-Analyseren)
+- [✏️ Ontwerpen](https://github.com/Annevd/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen)
+- [🔨 Bouwen](https://github.com/Annevd/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen)
+- [🖥️ Integreren](https://github.com/Annevd/the-web-is-for-everyone-interactive-functionality/wiki/4.-Integreren)
+- [🎮 Testen](https://github.com/Annevd/the-web-is-for-everyone-interactive-functionality/wiki/5.Testen)
 
 ### Overig
 
-- [🏃‍♀️ Sprint review]()
+- [🏃‍♀️ Sprint review](https://github.com/Annevd/the-web-is-for-everyone-interactive-functionality/wiki/Sprint-review)
 
 ## Sprint planning
 
