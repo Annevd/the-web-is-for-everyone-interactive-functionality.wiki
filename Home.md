@@ -15,7 +15,7 @@ Welcome to the the-web-is-for-everyone-interactive-functionality wiki!
 ## Sprint planning
 
 ### Week 1:
-- [ ] Eerste versie + code/design review
+- [x] Eerste versie + code/design review
 
 ### Week 2:
 - [ ] Workshop Progressive Enhancement
