@@ -4,7 +4,7 @@ Vandaag kwamen we weer op school samen met de opdrachtgevers van TuMi Mundo en h
 
 **Vragen:**
 
--
+- Waar ligt de focus op volgende sprint?
 
 
 ### Algemene feedback
