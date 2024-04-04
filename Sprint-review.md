@@ -10,7 +10,11 @@ Vandaag kwamen we weer op school samen met de opdrachtgevers van TuMi Mundo en h
 
 ### Algemene feedback
 
--
+- Liked playlists meer uitlichten.
+- Bij de liked playlists laten zien hoeveel playlists erin zitten.
+- In de playlists laten zien hoeveel verhalen er in zitten.
+- Ander menu op desktop, bijvoorbeeld bovenaan.
+- 
 
 ### Persoonlijke feedback
 
