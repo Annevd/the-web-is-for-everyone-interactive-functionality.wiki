@@ -1,5 +1,5 @@
-## ✅ 4 april 2024:
-### Sprint review
+# ✅ 4 april 2024:
+## Sprint review
 
 Vandaag kwamen we weer op school samen met de opdrachtgevers van TuMi Mundo en heeft iedereen zijn/haar website gepresenteerd en toegelicht. Aan de hand hiervan hebben wij nieuwe ideeën besproken, feedback ontvangen en vragen gesteld.
 
@@ -18,10 +18,12 @@ Vandaag kwamen we weer op school samen met de opdrachtgevers van TuMi Mundo en h
 
 De volgende sprint review zal plaatsvinden op woensdag 8 mei 10:00.
 
-### Wat ging er goed?
+## Wat ging er goed?
 
 - Het maken van GET routes
 - forEach loops gebruiken in de EJS
 - Filteren in de EJS
 
-### Wat kon beter?
+## Wat kon beter?
+- Meer schetsen
+- Meer aandacht besteden aan de grootte van knoppen en de kleurcontrasten
