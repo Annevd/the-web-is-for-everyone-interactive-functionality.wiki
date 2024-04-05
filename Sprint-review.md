@@ -17,3 +17,11 @@ Vandaag kwamen we weer op school samen met de opdrachtgevers van TuMi Mundo en h
 - Het zag er duidelijk en netjes uit.
 
 De volgende sprint review zal plaatsvinden op woensdag 8 mei 10:00.
+
+### Wat ging er goed?
+
+- Het maken van GET routes
+- forEach loops gebruiken in de EJS
+- Filteren in de EJS
+
+### Wat kon beter?
